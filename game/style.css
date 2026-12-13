@@ -1,0 +1,15 @@
+/* Emberfall Banner page shell: center the 1280x720 tactics board. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #1c0a02; min-height: 100vh; }
+body {
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  background: radial-gradient(1100px 620px at 50% 18%, #7c2d12 0%, #431407 55%, #1c0a02 100%);
+  display: flex; align-items: center; justify-content: center;
+}
+#stage { width: min(1280px, 100vw); padding: 10px; }
+#game {
+  width: 100%; height: auto; display: block; border-radius: 16px;
+  box-shadow: 0 24px 70px rgba(0,0,0,0.65), 0 0 0 3px rgba(251,191,36,0.55);
+  cursor: pointer; touch-action: manipulation;
+}
+#fallback { color: #fed7aa; text-align: center; font-size: 14px; margin: 10px 4px 2px; }

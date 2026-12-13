@@ -1,0 +1,6 @@
+{
+  "cover": "?shot=cover",
+  "boss": "?shot=boss",
+  "map": "?shot=map",
+  "shop": "?shot=shop"
+}
